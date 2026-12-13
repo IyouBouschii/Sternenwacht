@@ -1,0 +1,6 @@
+{
+  "name": "Sternenwacht: Erwachen",
+  "description": "Epischer Sci-Fi-Fantasy-Kampfsimulator im Stil von Destiny 2 mit Prolog, Die Letzte Stadt, unendlichem prozeduralem Universum, Herstellungssystem und über 100 Waffen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
